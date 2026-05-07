@@ -1,0 +1,56 @@
+{
+  "name": "infocera-landing-page",
+  "version": "1.0.0",
+  "description": "Premium corporate landing page for Infocera - Enterprise IT Solutions",
+  "main": "index.html",
+  "homepage": "https://www.infocera.in/",
+  "scripts": {
+    "start": "python -m http.server 8000 || npx http-server -p 8000",
+    "serve": "npx http-server -p 8000 -c-1",
+    "build": "echo 'Build script - implement as needed'",
+    "minify": "npm run minify:css && npm run minify:js",
+    "minify:css": "npx cssnano css/styles.css -o css/styles.min.css",
+    "minify:js": "npx terser js/script.js -o js/script.min.js",
+    "lint": "npm run lint:html && npm run lint:css && npm run lint:js",
+    "lint:html": "echo 'HTML linting - implement as needed'",
+    "lint:css": "npx stylelint css/styles.css",
+    "lint:js": "npx eslint js/script.js",
+    "optimize": "npm run minify && npm run lint",
+    "test": "echo 'Tests not configured yet'",
+    "deploy": "echo 'Deploy script - configure for your platform'"
+  },
+  "keywords": [
+    "landing page",
+    "corporate",
+    "enterprise",
+    "IT services",
+    "web development",
+    "modern design",
+    "responsive",
+    "SaaS"
+  ],
+  "author": "Infocera",
+  "license": "Proprietary",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/infocera/landing-page.git"
+  },
+  "bugs": {
+    "url": "https://github.com/infocera/landing-page/issues"
+  },
+  "devDependencies": {
+    "cssnano": "^5.1.15",
+    "eslint": "^8.40.0",
+    "http-server": "^14.1.1",
+    "stylelint": "^15.6.2",
+    "terser": "^5.18.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

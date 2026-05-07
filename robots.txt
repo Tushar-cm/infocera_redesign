@@ -1,0 +1,39 @@
+# Infocera Landing Page - Robots Configuration
+# Last Updated: May 2024
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /.env
+Disallow: /package.json
+Disallow: /README.md
+Disallow: /*.json$
+Disallow: /temp/
+Disallow: /cache/
+
+# Specific crawlers
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: MJ12bot
+Allow: /
+Crawl-delay: 1
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+# Sitemap
+Sitemap: https://www.infocera.in/sitemap.xml
+
+# Comments
+# This file controls how search engines crawl and index your website
+# Keep it updated when adding new sections or pages

@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Infocera - Premium IT Solutions for Enterprise Technology. Transform your business with scalable software, cloud infrastructure, and AI-driven strategies.">
+    <meta name="keywords" content="IT Solutions, Enterprise Software, Cloud Services, Web Development, Mobile Apps, AI, DevOps">
+    <meta name="author" content="Infocera">
+    <meta name="theme-color" content="#0f172a">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Infocera - Enterprise Technology Solutions">
+    <meta property="og:description" content="Transform your business with premium IT solutions engineered for performance, built for growth.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.infocera.in/">
+    
+    <title>Infocera - Premium Enterprise IT Solutions | Web, Cloud & AI</title>
+    
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-text">INFOCERA</span>
+                    <span class="logo-tagline">Seamless</span>
+                </a>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#why-us" class="nav-link">Why Us</a></li>
+                <li><a href="#technologies" class="nav-link">Technology</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary btn-sm">Get Started</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="grid-pattern"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text fade-in">
+                    <div class="badge">✨ Leading Enterprise Technology Partner</div>
+                    
+                    <h1 class="hero-title">
+                        Enterprise Solutions Built for
+                        <span class="gradient-text">High Performance</span>
+                    </h1>
+                    
+                    <p class="hero-description">
+                        Infocera delivers scalable software, intelligent cloud infrastructure, and data-driven strategies that transform businesses. Engineered for performance. Built for growth.
+                    </p>
+                    
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary btn-lg">Start Your Project</a>
+                        <a href="#services" class="btn btn-secondary btn-lg">Explore Services</a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">Successful Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Enterprise Clients</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">99%</span>
+                            <span class="stat-label">Client Retention</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual fade-in-delayed">
+                    <div class="hero-mockup">
+                        <svg viewBox="0 0 400 500" class="mockup-illustration">
+                            <!-- Modern 3D-like illustration -->
+                            <rect x="20" y="20" width="360" height="460" rx="20" fill="url(#mockup-gradient)" stroke="rgba(147, 197, 253, 0.2)" stroke-width="2"/>
+                            <rect x="30" y="40" width="340" height="80" rx="10" fill="rgba(59, 130, 246, 0.1)" stroke="rgba(59, 130, 246, 0.3)" stroke-width="1"/>
+                            <circle cx="60" cy="65" r="8" fill="rgba(59, 130, 246, 0.5)"/>
+                            <rect x="80" y="55" width="100" height="20" rx="4" fill="rgba(59, 130, 246, 0.2)"/>
+                            <rect x="30" y="140" width="340" height="200" rx="10" fill="rgba(59, 130, 246, 0.05)" stroke="rgba(59, 130, 246, 0.2)" stroke-width="1"/>
+                            <rect x="50" y="160" width="300" height="20" rx="4" fill="rgba(79, 172, 254, 0.3)"/>
+                            <rect x="50" y="195" width="250" height="12" rx="3" fill="rgba(59, 130, 246, 0.2)"/>
+                            <rect x="50" y="220" width="280" height="12" rx="3" fill="rgba(59, 130, 246, 0.2)"/>
+                            <rect x="50" y="245" width="240" height="12" rx="3" fill="rgba(59, 130, 246, 0.2)"/>
+                            <circle cx="70" cy="290" r="6" fill="rgba(59, 130, 246, 0.4)"/>
+                            <circle cx="100" cy="285" r="6" fill="rgba(79, 172, 254, 0.4)"/>
+                            <circle cx="130" cy="295" r="6" fill="rgba(59, 130, 246, 0.3)"/>
+                            <defs>
+                                <linearGradient id="mockup-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:rgba(59, 130, 246, 0.1);stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:rgba(30, 58, 138, 0.1);stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Overview -->
+    <section id="overview" class="overview">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Building Enterprise Technology</h2>
+                <p class="section-subtitle">A global leader in digital transformation, Infocera empowers organizations to innovate, scale, and succeed in the digital economy.</p>
+            </div>
+            
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <div class="overview-icon">🚀</div>
+                    <h3>Fast Execution</h3>
+                    <p>Agile methodologies ensure rapid deployment without compromising quality or security standards.</p>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">🛡️</div>
+                    <h3>Enterprise Grade</h3>
+                    <p>Security-first architecture with compliance certifications and industry-leading best practices.</p>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">📈</div>
+                    <h3>Scalable Solutions</h3>
+                    <p>Infrastructure designed to grow with your business, from startups to Fortune 500 enterprises.</p>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">🤝</div>
+                    <h3>Dedicated Support</h3>
+                    <p>24/7 technical support and strategic partnerships to ensure your success every step of the way.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label">OUR EXPERTISE</span>
+                <h2 class="section-title">Premium Technology Services</h2>
+                <p class="section-subtitle">End-to-end solutions designed to deliver measurable business impact and accelerate your digital transformation journey.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M8 12h24v16H8z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M12 28v-2M20 28v-2M28 28v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="4" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Web Development</h3>
+                    <p class="service-description">Modern, responsive web applications built with React, Vue, and Angular. From single-page apps to complex enterprise platforms.</p>
+                    <a href="#" class="service-link">Learn More →</a>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect x="8" y="10" width="24" height="14" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 10v-2M20 10v-2M28 10v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Mobile Development</h3>
+                    <p class="service-description">Native iOS, Android, and cross-platform applications with seamless user experiences and native performance.</p>
+                    <a href="#" class="service-link">Learn More →</a>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M8 14c0-2 1.5-3 3-3h18c1.5 0 3 1 3 3v12c0 2-1.5 3-3 3H11c-1.5 0-3-1-3-3v-12z" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="20" cy="20" r="4" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Cloud & DevOps</h3>
+                    <p class="service-description">AWS, Azure, and Google Cloud solutions with CI/CD pipelines, containerization, and infrastructure automation.</p>
+                    <a href="#" class="service-link">Learn More →</a>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 8v24M8 20h24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">AI & Machine Learning</h3>
+                    <p class="service-description">Predictive analytics, intelligent automation, and machine learning models that unlock actionable business insights.</p>
+                    <a href="#" class="service-link">Learn More →</a>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect x="8" y="8" width="24" height="24" rx="3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M14 14h12M14 20h12M14 26h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-description">User-centric design, brand identities, and creative solutions that elevate your digital presence and engagement.</p>
+                    <a href="#" class="service-link">Learn More →</a>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 8c-6.6 0-12 5.4-12 12s5.4 12 12 12 12-5.4 12-12-5.4-12-12-12zm0 20c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 14v8l5 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">QA & Testing</h3>
+                    <p class="service-description">Comprehensive testing strategies ensuring flawless software performance, security, and reliability at scale.</p>
+                    <a href="#" class="service-link">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="why-us">
+        <div class="container">
+            <div class="why-us-content">
+                <div class="why-us-text">
+                    <div class="section-label">COMPETITIVE ADVANTAGES</div>
+                    <h2 class="section-title">Why Industry Leaders Choose Infocera</h2>
+                    <p class="section-subtitle">We combine technical excellence, strategic thinking, and customer success to deliver transformative technology solutions.</p>
+                    
+                    <div class="why-us-list">
+                        <div class="why-us-item">
+                            <div class="why-us-icon">✓</div>
+                            <div>
+                                <h4>Expert Team</h4>
+                                <p>Certified engineers with 15+ years of enterprise experience across all major technologies.</p>
+                            </div>
+                        </div>
+                        <div class="why-us-item">
+                            <div class="why-us-icon">✓</div>
+                            <div>
+                                <h4>Proven Track Record</h4>
+                                <p>200+ successful projects delivering $500M+ in client value and measurable ROI.</p>
+                            </div>
+                        </div>
+                        <div class="why-us-item">
+                            <div class="why-us-icon">✓</div>
+                            <div>
+                                <h4>Agile Methodology</h4>
+                                <p>Rapid iteration, transparent communication, and flexible delivery adapted to your needs.</p>
+                            </div>
+                        </div>
+                        <div class="why-us-item">
+                            <div class="why-us-icon">✓</div>
+                            <div>
+                                <h4>24/7 Support</h4>
+                                <p>Round-the-clock technical support and strategic partnership for long-term success.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="why-us-visual">
+                    <div class="feature-showcase">
+                        <div class="showcase-card showcase-1">
+                            <span class="showcase-label">Performance First</span>
+                            <div class="showcase-chart">
+                                <div class="chart-bar" style="height: 90%"></div>
+                                <div class="chart-bar" style="height: 85%"></div>
+                                <div class="chart-bar" style="height: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="showcase-card showcase-2">
+                            <span class="showcase-label">99% Uptime SLA</span>
+                            <div class="gauge">99.8%</div>
+                        </div>
+                        <div class="showcase-card showcase-3">
+                            <span class="showcase-label">Security Certified</span>
+                            <div class="badges">
+                                <span class="badge-small">ISO 27001</span>
+                                <span class="badge-small">SOC 2</span>
+                                <span class="badge-small">GDPR</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section id="technologies" class="technologies">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label">TECHNOLOGY STACK</span>
+                <h2 class="section-title">Built on Modern, Enterprise-Grade Technologies</h2>
+                <p class="section-subtitle">We leverage industry-leading frameworks and platforms to build robust, scalable solutions.</p>
+            </div>
+            
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <svg viewBox="0 0 100 100" fill="none">
+                            <rect x="10" y="10" width="80" height="80" rx="8" stroke="currentColor" stroke-width="3" fill="rgba(255, 121, 0, 0.1)"/>
+                            <text x="50" y="60" font-size="24" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="currentColor">AWS</text>
+                        </svg>
+                    </div>
+                    <h3>AWS Cloud</h3>
+                    <p>Scalable infrastructure, serverless computing, and managed services for enterprise applications.</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <svg viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" fill="rgba(97, 218, 251, 0.1)"/>
+                            <path d="M50 30v40M30 50h40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>React.js</h3>
+                    <p>Modern frontend framework for building dynamic, responsive user interfaces at scale.</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <svg viewBox="0 0 100 100" fill="none">
+                            <rect x="15" y="35" width="70" height="30" rx="4" stroke="currentColor" stroke-width="2" fill="rgba(107, 114, 128, 0.1)"/>
+                            <path d="M30 40v20M50 40v20M70 40v20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Node.js</h3>
+                    <p>High-performance backend runtime for building scalable APIs and real-time applications.</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <svg viewBox="0 0 100 100" fill="none">
+                            <path d="M50 15c-19.3 0-35 15.7-35 35s15.7 35 35 35 35-15.7 35-35-15.7-35-35-35zm0 60c-13.8 0-25-11.2-25-25s11.2-25 25-25 25 11.2 25 25-11.2 25-25 25z" fill="currentColor" opacity="0.1"/>
+                            <circle cx="50" cy="50" r="8" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Python</h3>
+                    <p>Versatile language for data science, AI, automation, and backend development.</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <svg viewBox="0 0 100 100" fill="none">
+                            <path d="M25 50h50M50 25v50M40 40h20v20H40z" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Docker</h3>
+                    <p>Containerization for consistent, efficient deployment across development and production.</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <svg viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="35" stroke="currentColor" stroke-width="2" fill="rgba(13, 110, 253, 0.05)"/>
+                            <circle cx="50" cy="50" r="20" stroke="currentColor" stroke-width="1.5" fill="rgba(13, 110, 253, 0.1)"/>
+                            <circle cx="50" cy="50" r="5" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Kubernetes</h3>
+                    <p>Orchestration platform for automated deployment, scaling, and management of containerized applications.</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <svg viewBox="0 0 100 100" fill="none">
+                            <path d="M20 50h60M50 20v60M35 35h30v30H35z" stroke="currentColor" stroke-width="2.5" fill="rgba(16, 185, 129, 0.1)" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>MongoDB</h3>
+                    <p>NoSQL database for flexible, scalable data storage with high-throughput performance.</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <svg viewBox="0 0 100 100" fill="none">
+                            <rect x="20" y="20" width="60" height="60" rx="3" stroke="currentColor" stroke-width="2.5" fill="rgba(244, 63, 94, 0.05)"/>
+                            <path d="M35 40h30M35 55h30M35 70h20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>PostgreSQL</h3>
+                    <p>Enterprise-grade relational database with advanced features and ACID compliance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio / Case Studies -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label">CASE STUDIES</span>
+                <h2 class="section-title">Featured Client Success Stories</h2>
+                <p class="section-subtitle">See how we've helped leading companies transform their business through technology.</p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <svg viewBox="0 0 300 200" fill="none">
+                                <rect width="300" height="200" fill="url(#port-grad-1)"/>
+                                <circle cx="75" cy="50" r="30" fill="rgba(255,255,255,0.2)"/>
+                                <circle cx="250" cy="150" r="50" fill="rgba(255,255,255,0.1)"/>
+                                <text x="150" y="100" font-size="24" font-weight="bold" text-anchor="middle" fill="rgba(255,255,255,0.5)">FinTech Platform</text>
+                                <defs>
+                                    <linearGradient id="port-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#1e3a8a;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>FinTech Platform Modernization</h3>
+                        <p class="portfolio-description">Migrated legacy banking system to cloud-native architecture, reducing infrastructure costs by 60% while improving transaction throughput by 300%.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">AWS</span>
+                            <span class="tag">Kubernetes</span>
+                        </div>
+                        <div class="portfolio-metrics">
+                            <div class="metric">
+                                <span class="metric-value">300%</span>
+                                <span class="metric-label">Throughput Increase</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">6 months</span>
+                                <span class="metric-label">Delivery Time</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <svg viewBox="0 0 300 200" fill="none">
+                                <rect width="300" height="200" fill="url(#port-grad-2)"/>
+                                <rect x="50" y="40" width="40" height="120" fill="rgba(255,255,255,0.3)"/>
+                                <rect x="130" y="30" width="40" height="130" fill="rgba(255,255,255,0.4)"/>
+                                <rect x="210" y="50" width="40" height="110" fill="rgba(255,255,255,0.2)"/>
+                                <text x="150" y="170" font-size="18" font-weight="bold" text-anchor="middle" fill="rgba(255,255,255,0.6)">E-Commerce Analytics</text>
+                                <defs>
+                                    <linearGradient id="port-grad-2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#047857;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>E-Commerce Analytics Dashboard</h3>
+                        <p class="portfolio-description">Built real-time analytics platform processing 10M+ daily transactions, enabling data-driven decisions and increasing conversion rates by 45%.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Apache Spark</span>
+                            <span class="tag">Tableau</span>
+                        </div>
+                        <div class="portfolio-metrics">
+                            <div class="metric">
+                                <span class="metric-value">45%</span>
+                                <span class="metric-label">Conversion Lift</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">99.9%</span>
+                                <span class="metric-label">Uptime SLA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <svg viewBox="0 0 300 200" fill="none">
+                                <rect width="300" height="200" fill="url(#port-grad-3)"/>
+                                <circle cx="100" cy="60" r="25" fill="rgba(255,255,255,0.2)"/>
+                                <circle cx="200" cy="120" r="35" fill="rgba(255,255,255,0.15)"/>
+                                <path d="M80 140 Q150 120 220 150" stroke="rgba(255,255,255,0.4)" stroke-width="3"/>
+                                <text x="150" y="180" font-size="20" font-weight="bold" text-anchor="middle" fill="rgba(255,255,255,0.6)">AI-Powered Insights</text>
+                                <defs>
+                                    <linearGradient id="port-grad-3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Healthcare AI Diagnostic System</h3>
+                        <p class="portfolio-description">Developed ML-powered diagnostic system improving accuracy by 94%, reducing diagnosis time from 2 hours to 15 minutes, and enabling 10x more patient throughput.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">TensorFlow</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">HIPAA Compliant</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                        <div class="portfolio-metrics">
+                            <div class="metric">
+                                <span class="metric-value">94%</span>
+                                <span class="metric-label">Accuracy</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">10x</span>
+                                <span class="metric-label">Patient Throughput</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label">SOCIAL PROOF</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-subtitle">Join 50+ enterprise clients who trust Infocera for mission-critical technology solutions.</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Infocera transformed our entire infrastructure in just 6 months. Their team is incredibly professional, responsive, and truly understands enterprise needs."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RK</div>
+                        <div>
+                            <div class="author-name">Rajesh Kumar</div>
+                            <div class="author-title">CTO, Fortune 500 Fintech</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The quality of code, attention to detail, and commitment to delivery is exceptional. They've become an integral part of our engineering team."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div>
+                            <div class="author-name">Sarah Mitchell</div>
+                            <div class="author-title">VP Engineering, Tech Startup</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Beyond just delivering software, they provided strategic guidance that helped us build a sustainable technology foundation for the next decade."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AP</div>
+                        <div>
+                            <div class="author-name">Arun Patel</div>
+                            <div class="author-title">Founder, Healthcare SaaS</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="process">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label">OUR APPROACH</span>
+                <h2 class="section-title">How We Deliver Excellence</h2>
+                <p class="section-subtitle">A structured, proven methodology ensuring transparent communication and exceptional results at every stage.</p>
+            </div>
+            
+            <div class="process-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-number">01</div>
+                    <div class="timeline-content">
+                        <h3>Discovery & Strategy</h3>
+                        <p>We deeply understand your business goals, challenges, and requirements through collaborative workshops and analysis.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">02</div>
+                    <div class="timeline-content">
+                        <h3>Design & Planning</h3>
+                        <p>Our architects create detailed technical roadmaps, system designs, and project plans tailored to your specific needs.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">03</div>
+                    <div class="timeline-content">
+                        <h3>Agile Development</h3>
+                        <p>We build using iterative sprints with regular demos, feedback loops, and continuous integration for rapid, quality delivery.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">04</div>
+                    <div class="timeline-content">
+                        <h3>Testing & QA</h3>
+                        <p>Comprehensive testing across functionality, security, performance, and user experience ensures flawless quality.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">05</div>
+                    <div class="timeline-content">
+                        <h3>Deployment & Launch</h3>
+                        <p>Seamless, zero-downtime deployments with monitoring, logging, and support to ensure smooth production launches.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">06</div>
+                    <div class="timeline-content">
+                        <h3>Support & Optimization</h3>
+                        <p>24/7 technical support, proactive monitoring, and continuous optimization to maximize long-term success.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="cta-section">
+        <div class="cta-background">
+            <div class="gradient-orb orb-3"></div>
+            <div class="gradient-orb orb-4"></div>
+        </div>
+        
+        <div class="container">
+            <div class="cta-content">
+                <span class="cta-label">READY TO INNOVATE?</span>
+                <h2 class="cta-title">Transform Your Business with Enterprise Technology</h2>
+                <p class="cta-description">Partner with Infocera to build solutions that drive measurable impact. Let's discuss your next transformative project.</p>
+                <div class="cta-actions">
+                    <a href="#contact" class="btn btn-primary btn-lg">Start Your Project</a>
+                    <a href="tel:+918882824948" class="btn btn-secondary btn-lg">Call Us: +91 8882824948</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <span class="logo-text">INFOCERA</span>
+                        <span class="logo-tagline">Seamless</span>
+                    </a>
+                    <p class="footer-description">Enterprise technology solutions engineered for performance, built for growth, trusted by global leaders.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn" class="social-link">in</a>
+                        <a href="#" aria-label="Twitter" class="social-link">tw</a>
+                        <a href="#" aria-label="Facebook" class="social-link">fb</a>
+                        <a href="#" aria-label="GitHub" class="social-link">gh</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">Mobile Apps</a></li>
+                        <li><a href="#services">Cloud Solutions</a></li>
+                        <li><a href="#services">AI & ML</a></li>
+                        <li><a href="#services">UI/UX Design</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:+918882824948">+91 8882824948</a></li>
+                        <li><a href="mailto:info@infocera.in">info@infocera.in</a></li>
+                        <li>First Floor, L29-L34<br>Block L, Connaught Place<br>New Delhi, Delhi - 110001</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section footer-newsletter">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-description">Subscribe for insights on enterprise technology and digital transformation.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="your@email.com" required>
+                        <button type="submit" class="btn btn-sm">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Infocera. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                    <a href="#cookies">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <h2>Get Started with Infocera</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="company">Company *</label>
+                    <input type="text" id="company" name="company" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Tell us about your project *</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
